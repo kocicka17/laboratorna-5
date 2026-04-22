@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна - Ольга Старунчак</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+    <header>
+        <h1>Автоматизація та комп'ютерно-інтегровані технології</h1>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="group.html">Викладачі</a></li>
+                <li><a href="competencies.html">Компетенції</a></li>
+                <li><a href="components.html">Компоненти</a></li>
+                <li><a href="graph.html">Схема</a></li>
+                <li><a href="reports.html">Звіти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Профіль програми (PDF)</h2>
+        <div class="frame-container">
+            <iframe class="frame" src="https://docs.google.com/document/d/e/2PACX-1vRLWXTgTxtzPctPY7_3seDBxTidCBynE1Fo-XsZzn0IA1eq2Kop5YzdpZDHyd4KmUTfRRqmnf82eFL1/pub?embedded=true"></iframe>
+        </div>
+
+        <div class="video-section" style="text-align: center; margin-top: 20px;">
+            <h2>Відео презентація ІФНТУНГ</h2>
+            <a href="https://www.youtube.com/watch?v=MIQlebi_pOA" target="_blank" style="text-decoration: none; display: inline-block; position: relative;">
+                <img src="https://img.youtube.com/vi/MIQlebi_pOA/maxresdefault.jpg" 
+                     alt="Переглянути відео" 
+                     style="width: 100%; max-width: 600px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); display: block;">
+                
+                <div style="
+                    position: absolute; 
+                    top: 50%; 
+                    left: 50%; 
+                    transform: translate(-50%, -50%);
+                    width: 70px; 
+                    height: 70px; 
+                    background: rgba(255, 0, 0, 0.9); 
+                    border-radius: 50%; 
+                    display: flex; 
+                    align-items: center; 
+                    justify-content: center;
+                    box-shadow: 0 0 20px rgba(0,0,0,0.5);">
+                    <div style="
+                        border-style: solid; 
+                        border-width: 15px 0 15px 25px; 
+                        border-color: transparent transparent transparent white;
+                        margin-left: 5px;">
+                    </div>
+                </div>
+                <p style="margin-top: 10px; color: #555; font-size: 0.9em;">(Натисніть, щоб переглянути на YouTube)</p>
+            </a>
+        </div>
+
+        <div class="form-container">
+            <h2>Підписка на дайджест</h2>
+            <form id="feedbackForm">
+                <p>Email: <input type="email" required placeholder="example@mail.com"></p>
+                <p>Категорії новин:<br>
+                    <input type="checkbox" id="c1"> <label for="c1">Технології</label><br>
+                    <input type="checkbox" id="c2"> <label for="c2">Освіта</label><br>
+                    <input type="checkbox" id="c3"> <label for="c3">Події</label>
+                </p>
+                <p><input type="checkbox" id="agree" required> <label for="agree">Згода з правилами (обов'язково)</label></p>
+                <button type="submit">Підписатися</button>
+            </form>
+        </div>
+    </main>
+
+    <footer><p style="text-align:center">Ольга Старунчак © ІФНТУНГ, 2026</p></footer>
+</body>
+</html>
